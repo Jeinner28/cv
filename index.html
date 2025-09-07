@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Currículo</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Fuente e íconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sección 1: Foto + Contacto -->
+ <header>
+    <img src="Imagen1.jpg" alt="Mi Foto">
+    <h1>Jesús Marín</h1>
+    <p>Comisario General del Cuerpo de Investigaciones Científicas Penales y Ciminalística</p>
+    <hr>
+    <p>Jubilado</p>    
+    <div class="contact-icons">
+        <div class="contact-item">
+            <a href="https://wa.link/bksjt4" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <span>+58-4143706289</span>
+        </div>
+        <div class="contact-item">
+            <a href="https://facebook.com/tuusuario" target="_blank"><i class="fab fa-facebook"></i></a>
+            <span>Jesús E Marín Z</span>
+        </div>
+        <div class="contact-item">
+            <a href="#" id="emailBtn"><i class="fas fa-envelope"></i></a>
+            <span>Jesusmarinz@gmail.com</span>
+        </div>
+
+    </div>
+ </header>
+
+
+ <!-- Modal (oculto al inicio) -->
+<div id="emailModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Enviar correo</h2>
+    <form action="send_email.php" method="POST">
+      <label for="name">Nombre completo:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Teléfono:</label>
+      <input type="text" id="phone" name="phone" required>
+
+      <label for="message">Mensaje:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+
+
+
+  <!-- Sección 1 -->
+<section>
+  <h2>Estudios realizados</h2>
+  
+  <!-- Grid con los títulos -->
+  <div class="accordion-grid">
+    <div class="accordion-item" data-content="Información detallada del estudio 1.">
+      <button class="accordion-title">Licenciado en Ciencias Policiales 4° Nivel</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 2.">
+      <button class="accordion-title">Especialista en Criminalística</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 3.">
+      <button class="accordion-title">Título 3</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 4.">
+      <button class="accordion-title">Título 4</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 5.">
+      <button class="accordion-title">Título 5</button>
+    </div>
+  </div>
+
+  <!-- Contenedor donde se muestra la info -->
+  <div class="accordion-display">
+    <p>Haz clic en un título para ver la información aquí.</p>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- Sección 2 -->
+<section>
+  <h2>Cursos realizados</h2>
+  
+  <!-- Grid con los títulos -->
+  <div class="accordion-grid">
+    <div class="accordion-item" data-content="Información detallada del estudio 1.">
+      <button class="accordion-title">Licenciado en Ciencias Policiales 4° Nivel</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 2.">
+      <button class="accordion-title">Especialista en Criminalística</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 3.">
+      <button class="accordion-title">Título 3</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 4.">
+      <button class="accordion-title">Título 4</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 5.">
+      <button class="accordion-title">Título 5</button>
+    </div>
+  </div>
+
+  <!-- Contenedor donde se muestra la info -->
+  <div class="accordion-display">
+    <p>Haz clic en un título para ver la información aquí.</p>
+  </div>
+</section>
+
+
+<!-- Sección 3 -->
+<section>
+  <h2>Carrera Policial</h2>
+  
+  <!-- Grid con los títulos -->
+  <div class="accordion-grid">
+    <div class="accordion-item" data-content="Información detallada del estudio 1.">
+      <button class="accordion-title">Licenciado en Ciencias Policiales 4° Nivel</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 2.">
+      <button class="accordion-title">Especialista en Criminalística</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 3.">
+      <button class="accordion-title">Título 3</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 4.">
+      <button class="accordion-title">Título 4</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 5.">
+      <button class="accordion-title">Título 5</button>
+    </div>
+  </div>
+
+  <!-- Contenedor donde se muestra la info -->
+  <div class="accordion-display">
+    <p>Haz clic en un título para ver la información aquí.</p>
+  </div>
+</section>
+
+
+
+
+<!-- Sección 4 -->
+<section>
+  <h2>Experiencia Laboral</h2>
+  
+  <!-- Grid con los títulos -->
+  <div class="accordion-grid">
+    <div class="accordion-item" data-content="Información detallada del estudio 1.">
+      <button class="accordion-title">Licenciado en Ciencias Policiales 4° Nivel</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 2.">
+      <button class="accordion-title">Especialista en Criminalística</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 3.">
+      <button class="accordion-title">Título 3</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 4.">
+      <button class="accordion-title">Título 4</button>
+    </div>
+    <div class="accordion-item" data-content="Información detallada del estudio 5.">
+      <button class="accordion-title">Título 5</button>
+    </div>
+  </div>
+
+  <!-- Contenedor donde se muestra la info -->
+  <div class="accordion-display">
+    <p>Haz clic en un título para ver la información aquí.</p>
+  </div>
+</section>
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>

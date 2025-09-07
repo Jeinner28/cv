@@ -1,0 +1,233 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000000;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #611b1b, #000000);
+      color: white;
+      border-radius: 0 0 30px 30px;
+    }
+
+    header img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 15px;
+    }
+
+    .contact-icons {
+  display: flex;
+  flex-direction: column; /* Por defecto columnas en móvil */
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  color: white;
+}
+
+.contact-item a {
+  color: white;
+  font-size: 1.8rem;
+  transition: transform 0.2s;
+}
+
+.contact-item a:hover {
+  transform: scale(1.2);
+  color: #ffdd57;
+}
+
+/* En pantallas grandes los ítems estarán uno al lado del otro */
+@media (min-width: 768px) {
+  .contact-icons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    section h2 {
+      margin-bottom: 20px;
+      color: #4f46e5;
+    }
+
+    /* Secciones notables en blanco */
+    .placeholder {
+      height: 150px;
+      border: 2px dashed #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #94a3b8;
+      font-style: italic;
+    }
+
+
+
+/* Modal */
+/* Animación de entrada */
+@keyframes fadeInZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Animación de salida */
+@keyframes fadeOutZoom {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Estado de entrada */
+.modal.show .modal-content {
+  animation: fadeInZoom 0.3s ease forwards;
+}
+
+/* Estado de salida */
+.modal.hide .modal-content {
+  animation: fadeOutZoom 0.3s ease forwards;
+}
+
+
+
+.modal-content h2 {
+  margin-bottom: 15px;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modal-content button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #4338ca;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+
+
+
+.accordion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.accordion-item {
+  background: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.accordion-title {
+  width: 100%;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.accordion-title:hover {
+  background: #4338ca;
+}
+
+.accordion-display {
+  display: none; /* oculto al inicio */
+  background: #eef2ff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.05);
+  min-height: 100px;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+.accordion-display.fade {
+  opacity: 0;
+}
